@@ -2,7 +2,7 @@
 
 ## Game Programmer & Software Engineering Student
 
-I am a Software Engineering student at **McGill University** (Class of 2028) based in **Montreal, QC**. I specialize in gameplay programming, AI behavior systems, and engine architecture. Most recently, I worked as a **C++ Content Pipeline Unreal Engine Software Developer Intern at CAE**! I also make games on [itch.io](https://youssefjango.itch.io/) and plan to expand, so stay tuned :) I participated in the Ubisoft Games Lab 2026 along side some really talented programmers and artists to produce [🪐 Cassini M.](https://psycho36.itch.io/cassini-m)
+I am a Software Engineering student at **McGill University** (Class of 2028) based in **Montreal, QC**. I specialize in gameplay programming, AI behavior systems, and engine architecture. Most recently, I worked as a **C++ Content Pipeline Unreal Engine Software Developer Intern at CAE**! I also make games on [itch.io (profile)](https://youssefjango.itch.io/) and plan to expand, so stay tuned :) I participated in the Ubisoft Games Lab 2026 along side some really talented programmers and artists to produce [🪐 Cassini M.](https://psycho36.itch.io/cassini-m)
 
 📄 **Check out my full resume here:** [**Youssef B.**](./Fall2026CV.pdf)
 
@@ -33,11 +33,31 @@ I am a Software Engineering student at **McGill University** (Class of 2028) bas
 
 
 ## Some Featured Projects (which you can play on itch.io!)
-
+# Gameplay Development
 *   [**Unreal Shooter** | *Unreal Engine 5.6, C++*](https://github.com/youssefjango/ShooterSam)
-*   [**C++ Retro Pong Engine** | *C++, Win32 API*](https://youssefjango.itch.io/retro-pong)
 *   [**Cassini M.** | *Unity, C#*](https://psycho36.itch.io/cassini-m)
+*   [**Tank Trouble 3D** | *C++, Unreal Engine 5.6*](https://github.com/youssefjango/BattleBlaster)
+*   [**Light out of Memory Again (Epic Mega Jam 2025 Submission** | *C++, Unreal Engine 5.6*](https://github.com/youssefjango/HereWeGoAgain)
+*   [**Bubble Me Home** | *C++, Unreal Engine 5.6*](https://github.com/AdamFarahat/GameDevTVJam)
+*   [**Single Mom In your Area (McGameJam 2026 2nd Place & Most Creative Game)** | *C#, Unity*](https://github.com/RyanDeBarros/McGameJam2026) 
+*   [**Assylum Huggers** | *C#, Unity*](https://github.com/MauriceELkouby/Dingo-2026)
+*   [**Flashlight of the Damned** | *C#, Unity*](https://github.com/KianZhu/Flashlight/)   
+*   [**Grandpa's Spell** | *C#, Unity*](https://github.com/kaidalisohaib/GameJamVanier2024)
+* [**Dream Runner** | *C#, Unity*](https://github.com/zangjiucheng/GameJam2023)  ![First GameJam](https://img.shields.io/badge/%E2%86%90%20VERY%20FIRST%20GAME%20JAM%20!%20(the%20dream%20became%20a%20nightmare%20spoilers%20by%20the%20way)-FF69B4?style=flat-square)  
 
+# Engine Development
+*   [**C++ Retro Pong Engine** | *C++, Win32 API*](https://github.com/youssefjango/PingPongRetro)
+*   [**Vulkan Tanks Online** | *C++, Vulkan API, Valve's GameNetworkingSockets*](https://github.com/benyoon1/conuhacksX)
+
+# General Software Development
+*   [**School Manager** | *Java, Custom Database Parser*](https://github.com/youssefjango/School-Manager)
+*   [**Self-Driving AI Car** | *Java, JavaFX, ML*](https://github.com/youssefjango/SelfDrivingCar_AI_Project_Prog3)
+*   [**Race Better** | *Java, JavaFX*](https://github.com/youssefjango/RaceBetter)
+*   [**Walking AI Simulator** | *Java, JavaFX, ML*](https://github.com/youssefjango/RaceBetter) 
+
+# Web Development
+*   [**Memo.AI** | *React.js, Vite, python, FastAPI*](https://github.com/youssefjango/MAISHackathon2025)
+*   [**ReminAIs** | *React.js*](https://github.com/kaidalisohaib/ReminAiS)
 
 ## Experience Highlight
 

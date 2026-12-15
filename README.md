@@ -1,5 +1,21 @@
 <div align="center">
- 
+<pre>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⠀⢠⠶⢤⠶⡄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⠈⠣⡀⡽⠁
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⠲⡚⢚⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  ⡇⢸⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⡞⠋⠑⢦⡠⠤⠶⠦⣄⠀⠀⠀⠀⠀⡴⠁⡘⠀
+⠀⠀⠀⠀⠀⣠⠒⠈⠉⠒⠲⠁⠀⠀___ ⠓⠦⠤⠴⠋⠀⡰⠁⠀
+⠀⠀⠀⠀⠀⡇⢀⠖⠚⠛⠋⡇⠀⠀[(🔵)]⢀⡄⠀⠀⡠⠞⠀⠀⠀
+⠀⠀⠀⠀⠀⣧⠈⢆⠀⠀⢀⡇⠀⠀⠀⠀⠀⡤⢯⢠⠎⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠘⢇⠀⠑⠒⠊⢠⠖⠀⠀⠀⠀⠑⢊⡟⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⢈⡗⠤⠀⠴⠃⠀⢀⣀⣀⣀⠴⠊⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢀⡔⠁⠀⠀⠀⠀⠀⠀⠀⢠⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⢰⠟⠀⠀⠀⠢⠄⣀⡤⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢶⡦⢠⡇⠀⠀⠀⠀⠀⠀⢨⣿⡆⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠈⠓⠚⢇⠀⠀⠀⠀⠀⠀⢹⠋⠀⠀⣸⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠁⢒⡒⠂⠈⠉⠞⠓⠚⠙⠴⠃⠀⠀
+</pre>⠀⠀⠀⠀⠀
 # Hi there, I'm Youssef Ben Mouny! 👋
  
 ### Game Programmer & Software Engineering Student
@@ -11,24 +27,26 @@
  
 ---
  
-## 🧑‍💻 About Me
+## About Me
  
-I specialize in **gameplay programming**, **AI behavior systems** and **engine architecture**. Most recently, I worked as a **C++ Online Programmer Intern at Ubisoft**.
+I specialize in **gameplay programming**, **AI behavior systems** and **engine architecture**. Most recently, I worked as a **C++ Online Programmer Intern at Ubisoft**!
  
 I also took part in the **Ubisoft Games Lab 2026** alongside some really talented programmers and artists to produce [🪐 Cassini M.](https://psycho36.itch.io/cassini-m)
  
 ## 🛠️ Technical Skills
  
 **Languages**
- 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI%2BPHBhdGggZD0iTTExNy41IDMzLjVsLjMtLjJjLS42LTEuMS0xLjUtMi4xLTIuNC0yLjZMNjcuMSAyLjljLS44LS41LTEuOS0uNy0zLjEtLjctMS4yIDAtMi4zLjMtMy4xLjdsLTQ4IDI3LjljLTEuNyAxLTIuOSAzLjUtMi45IDUuNHY1NS43YzAgMS4xLjIgMi4zLjkgMy40bC0uMi4xYy41LjggMS4yIDEuNSAxLjkgMS45bDQ4LjIgMjcuOWMuOC41IDEuOS43IDMuMS43IDEuMiAwIDIuMy0uMyAzLjEtLjdsNDgtMjcuOWMxLjctMSAyLjktMy41IDIuOS01LjRWMzYuMWMuMS0uOCAwLTEuNy0uNC0yLjZ6bS01My41IDcwYy0yMS44IDAtMzkuNS0xNy43LTM5LjUtMzkuNVM0Mi4yIDI0LjUgNjQgMjQuNWMxNC43IDAgMjcuNSA4LjEgMzQuMyAyMGwtMTMgNy41QzgxLjEgNDQuNSA3My4xIDM5LjUgNjQgMzkuNWMtMTMuNSAwLTI0LjUgMTEtMjQuNSAyNC41czExIDI0LjUgMjQuNSAyNC41YzkuMSAwIDE3LjEtNSAyMS4zLTEyLjRsMTIuOSA3LjZjLTYuOCAxMS44LTE5LjYgMTkuOC0zNC4yIDE5Ljh6TTExNSA2MmgtMy4ybC0uOSA0aDQuMXY1aC01bC0xLjIgNmgtNC45bDEuMi02aC0zLjhsLTEuMiA2aC00LjhsMS4yLTZIOTR2LTVoMy41bC45LTRIOTR2LTVoNS4zbDEuMi02aDQuOWwtMS4yIDZoMy44bDEuMi02aDQuOGwtMS4yIDZoMi4ydjV6bS0xMi43IDRoMy44bC45LTRoLTMuOHoiLz48L3N2Zz4%3D&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OCaml](https://img.shields.io/badge/OCaml-EC6813?style=for-the-badge&logo=ocaml&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Verse](https://img.shields.io/badge/Verse-5B2BE0?style=for-the-badge&logo=epicgames&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+
+
  
 **Game Engines & Graphics**
  
